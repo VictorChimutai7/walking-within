@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Come and Walk — Walking Within</title>
+  <meta name="description" content="Join the Walking Within family. Carry a daily question, begin a club, or offer to facilitate a circle of reflection and dialogue.">
+  <meta name="theme-color" content="#1b4332">
+  <link rel="icon" href="LOGO.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="LOGO.png" alt="" width="68" height="68">
+        <span class="brand-text">
+          <strong>Walking Within</strong>
+          <small>Reflective Questions</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="about.html">About</a>
+        <a href="practice.html">The Practice</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="family.html">The Family</a>
+        <a href="merchandise.html">Merchandise</a>
+        <a href="founder.html">Founder</a>
+        <a class="btn btn-gold" href="join.html" aria-current="page">Join the family</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-light">Come and walk</p>
+        <h1>Begin with a pause.</h1>
+        <p class="lede">You do not need to arrive with an answer. The family began when people were willing to sit with one question. That is still the door.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="ways">
+          <article class="way">
+            <h3>Carry the question</h3>
+            <p>Take one reflective question into the day. Remember it at work, in study, in prayer, in conversation, or in a quiet moment. Let it interrupt certainty before it asks for a performance.</p>
+            <p><a href="practice.html#today">Today’s question</a></p>
+          </article>
+          <article class="way">
+            <h3>Gather a circle</h3>
+            <p>A club can be small. Silence, the question, personal reflection, dialogue, discernment, and a closing that fits the group. A university, parish, workplace or kitchen table can hold it.</p>
+            <p><a href="clubs.html">How a club meets</a></p>
+          </article>
+          <article class="way">
+            <h3>Help others listen</h3>
+            <p>Facilitators are formed to protect dignity, hold disagreement, and keep the room reflective. They are companions of the question, learning the same walk as everyone else.</p>
+            <p><a href="family.html#principles">The principles of the room</a></p>
+          </article>
+          <article class="way">
+            <h3>Remain yourself</h3>
+            <p>Come as you are: Catholic, Protestant, of another religious tradition, or searching for meaning without a religious name for it. Difference stays in the room, and becomes a way of learning.</p>
+            <p><a href="family.html">The family</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band-paper">
+      <div class="wrap form-layout">
+        <div class="prose">
+          <p class="eyebrow">A note to the family</p>
+          <h2>Say how you hope to walk.</h2>
+          <p>Many people first met through the WhatsApp family that began on 27 September 2026. This note prepares the words you can bring into that conversation, or to a circle you are ready to begin.</p>
+          <p>The note is composed here on your device. When you submit, you can copy it and share it with the family in the way you already meet them.</p>
+          <p class="closing-line">Stop. Reflect. Question. Discern. Walk.</p>
+        </div>
+        <div class="form-card">
+          <form data-join-form novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="from">Where are you walking from?</label>
+              <input id="from" name="from" type="text" autocomplete="address-level2" placeholder="City, country">
+            </div>
+            <div class="field">
+              <label for="part">How do you hope to take part?</label>
+              <select id="part" name="part" required>
+                <option value="">Choose one</option>
+                <option>Walk with the daily question</option>
+                <option>Help begin a club</option>
+                <option>Offer to facilitate</option>
+                <option>Join the conversation</option>
+                <option>I am still finding my place</option>
+                <option>Ask about merchandise</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="note">A note, if you wish</label>
+              <textarea id="note" name="note" placeholder="A question you are already carrying, or the kind of circle you hope to gather."></textarea>
+            </div>
+            <p class="form-error" data-form-error role="alert"></p>
+            <button class="btn btn-gold" type="submit">Prepare my note</button>
+            <p class="form-note">Nothing is sent to a server. You copy the note and carry it yourself.</p>
+          </form>
+          <div class="form-success" data-form-success hidden>
+            <h3>You are welcome, <span data-success-name></span>.</h3>
+            <p>Your note is ready. Copy it and bring it to the Walking Within family, then begin with a question you can actually live with today.</p>
+            <pre class="copied-note" data-composed-note></pre>
+            <div class="question-actions">
+              <button class="btn btn-green" type="button" data-copy-note>Copy the note</button>
+              <a class="btn btn-line" data-mail-link hidden>Open an email</a>
+              <a class="btn btn-line" href="practice.html#today">Carry today’s question</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="LOGO.png" alt="" width="56" height="56">
+          <span class="brand-text">
+            <strong>Walking Within</strong>
+            <small>Reflective Questions</small>
+          </span>
+        </a>
+        <p>A culture of reflection, dialogue and discernment. Philosophical, spiritual and human formation.</p>
+      </div>
+      <div>
+        <p class="footer-label">The walk</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="practice.html">The practice</a></li>
+          <li><a href="practice.html#today">A question for today</a></li>
+          <li><a href="clubs.html">Clubs</a></li>
+          <li><a href="merchandise.html">Merchandise</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">The family</p>
+        <ul>
+          <li><a href="family.html">Who we are</a></li>
+          <li><a href="family.html#principles">Foundational principles</a></li>
+          <li><a href="founder.html">The founder</a></li>
+          <li><a href="join.html">Come and walk</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">The invitation</p>
+        <p class="footer-invite">Stop. Reflect. Question. Discern. Walk.</p>
+        <p>Arrupe Jesuit Community<br>Harare, Zimbabwe</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span data-year>2026</span> Walking Within</p>
+      <p>An Ignatian-inspired initiative offered for discernment and accompaniment. Not presented as an official work of the Society of Jesus.</p>
+    </div>
+  </footer>
+  <div class="mobile-bar">
+    <a href="practice.html#today">Today’s question</a>
+    <a href="join.html">Join the family</a>
+  </div>
+  <script src="js/site.js"></script>
+</body>
+</html>
