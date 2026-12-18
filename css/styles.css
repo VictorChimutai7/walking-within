@@ -1121,6 +1121,85 @@ a.good:hover {
   text-decoration: underline;
 }
 
+.leaders {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  align-items: stretch;
+}
+
+.leader {
+  background: var(--paper);
+  border-radius: 1.45rem;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.18s ease;
+}
+
+a.leader:hover {
+  transform: translateY(-2px);
+  color: inherit;
+}
+
+.leader-photo {
+  background: #efe8dc;
+}
+
+.leader-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.leader-photo img.leader-victor {
+  object-position: center 22%;
+}
+
+.leader-photo img.leader-isaac {
+  object-position: 24% 22%;
+}
+
+.leader-photo img.leader-chiedza {
+  object-position: center 4%;
+}
+
+.leader-body {
+  padding: 1.25rem 1.3rem 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.leader-body h3 {
+  margin: 0;
+}
+
+.leader-role {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+
+.leader-body p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.leader-meta {
+  margin: 0.85rem 0 0;
+  font-weight: 700;
+  color: var(--green);
+}
+
 @media (max-width: 1080px) {
   .nav-toggle {
     display: inline-flex;
@@ -1148,6 +1227,10 @@ a.good:hover {
     padding: 0.55rem 0.2rem;
   }
 
+  .site-nav a[aria-current="page"]:not(.btn) {
+    width: fit-content;
+  }
+
   .site-nav .btn {
     margin-top: 0.4rem;
     width: 100%;
@@ -1163,6 +1246,7 @@ a.good:hover {
   .footer-grid,
   .form-layout,
   .goods,
+  .leaders,
   .pillars,
   .phases,
   .ways,
