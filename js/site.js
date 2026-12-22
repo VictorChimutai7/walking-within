@@ -1,4 +1,4 @@
-const FAMILY_EMAIL = "";
+const FAMILY_EMAIL = "walking2026within@gmail.com";
 
 const QUESTIONS = [
   { theme: "Attention", text: "What am I taking for granted about the way I am living today?" },

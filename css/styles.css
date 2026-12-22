@@ -499,6 +499,70 @@ p:last-child {
   color: var(--green-deep);
 }
 
+.contact-mail {
+  margin-top: 0.4rem;
+  font-weight: 700;
+}
+
+.contact-mail a {
+  color: var(--green);
+}
+
+.contact-band {
+  background: var(--paper);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow);
+  padding: clamp(1.6rem, 4vw, 2.6rem);
+}
+
+.contact-band .lede {
+  max-width: 38rem;
+  margin-bottom: 1.2rem;
+}
+
+.footer-mail {
+  display: inline-block;
+  margin-top: 0.55rem;
+  word-break: break-word;
+}
+
+.whatsapp-band {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+  background: var(--paper);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow);
+  padding: clamp(1.6rem, 4vw, 2.6rem);
+}
+
+.whatsapp-band .lede {
+  max-width: 38rem;
+  margin-bottom: 1.2rem;
+}
+
+.whatsapp-band img {
+  width: 220px;
+  height: 220px;
+  border-radius: 1rem;
+  background: var(--paper);
+}
+
+.whatsapp-join {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin: 1rem 0 0.4rem;
+}
+
+.whatsapp-join img {
+  width: 132px;
+  height: 132px;
+  border-radius: 0.8rem;
+}
+
 .flow {
   list-style: none;
   margin: 0.2rem 0 1.25rem;
@@ -751,6 +815,10 @@ p:last-child {
 .cta-box p {
   color: rgba(247, 243, 236, 0.84);
   max-width: 40rem;
+}
+
+.cta-box p a {
+  color: var(--gold-soft);
 }
 
 .site-footer {
@@ -1245,6 +1313,8 @@ a.leader:hover {
   .cta-box,
   .footer-grid,
   .form-layout,
+  .whatsapp-band,
+  .whatsapp-join,
   .goods,
   .leaders,
   .pillars,
